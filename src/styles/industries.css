@@ -1,0 +1,365 @@
+/* =========================================================
+   HOMEPAGE INDUSTRY HIGHLIGHTS
+   Four image-backed cards; the section introduces the industries.
+   ========================================================= */
+
+.industries-section .industry-card {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-color: #dfe8e1;
+}
+
+.industries-section .industry-card[data-industry="pharma"] {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.90) 0%,
+      rgba(255, 255, 255, 0.65) 48%,
+      rgba(255, 255, 255, 0.10) 100%
+    ),
+    url('/assets/industry-pharma.webp');
+}
+
+.industries-section .industry-card[data-industry="cosmetics"] {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.90) 0%,
+      rgba(255, 255, 255, 0.65) 48%,
+      rgba(255, 255, 255, 0.10) 100%
+    ),
+    url('/assets/industry-cosmetics.webp');
+}
+
+.industries-section .industry-card[data-industry="oil"] {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.90) 0%,
+      rgba(255, 255, 255, 0.65) 48%,
+      rgba(255, 255, 255, 0.10) 100%
+    ),
+    url('/assets/industry-oil-food.webp');
+}
+
+.industries-section .industry-card[data-industry="chemicals"] {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.90) 0%,
+      rgba(255, 255, 255, 0.65) 48%,
+      rgba(255, 255, 255, 0.10) 100%
+    ),
+    url('/assets/industry-chemicals-home-care.webp');
+}
+
+.industries-section .industry-card h3 {
+  color: #172a20;
+}
+
+.industries-section .industry-card p {
+  color: #4f5f55;
+}
+
+.industries-section .industry-card .industry-link {
+  color: #214e3b;
+}
+
+.industries-explore-row {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.industries-explore-button {
+  min-width: 190px;
+}
+
+/* =========================================================
+   INDUSTRIES PAGE — DETAILED INDUSTRY PROFILES
+   ========================================================= */
+
+.industries-detail-list {
+  padding: 34px 0 78px;
+  background: #f7faf7;
+}
+
+.industry-profile {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  gap: clamp(30px, 4.8vw, 66px);
+  align-items: center;
+  padding: clamp(28px, 4vw, 54px);
+  margin-bottom: 28px;
+  background: #fff;
+  border: 1px solid #e3eae4;
+  scroll-margin-top: 105px;
+}
+
+.industry-profile:last-child {
+  margin-bottom: 0;
+}
+
+.industry-profile.is-reversed .industry-profile__visual {
+  order: 2;
+}
+
+.industry-profile.is-reversed .industry-profile__content {
+  order: 1;
+}
+
+.industry-profile__visual {
+  position: relative;
+  min-width: 0;
+}
+
+.industry-profile__visual img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  max-height: 430px;
+  object-fit: cover;
+  background: #edf4ef;
+}
+
+.industry-profile__image-caption {
+  display: block;
+  margin-top: 11px;
+  color: #78867d;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.industry-profile__content {
+  min-width: 0;
+}
+
+.industry-profile__content > .eyebrow {
+  color: var(--primary);
+  line-height: 1.7;
+}
+
+.industry-profile__content h2 {
+  margin: 10px 0 15px;
+  color: #172a20;
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.14;
+  letter-spacing: -1.4px;
+}
+
+.industry-profile__lead {
+  max-width: 690px;
+  margin-bottom: 23px;
+  color: #5d6b62;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.industry-profile__group {
+  margin-top: 21px;
+}
+
+.industry-profile__group h3 {
+  margin-bottom: 11px;
+  color: #26392e;
+  font: 700 13px Manrope, sans-serif;
+  letter-spacing: 0;
+}
+
+.industry-profile__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.industry-profile__chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 11px;
+  border: 1px solid #dce7de;
+  background: #f4f8f4;
+  color: #41584a;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.industry-profile__focus-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.industry-profile__focus-list li {
+  position: relative;
+  padding-left: 17px;
+  color: #5d6b62;
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.industry-profile__focus-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--primary);
+  font-weight: 800;
+}
+
+.industry-profile__machine-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.industry-profile__machine-heading h3 {
+  margin-bottom: 11px;
+}
+
+.industry-profile__machine-heading > span {
+  color: #849087;
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.industry-profile__machines {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.industry-machine-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  padding: 9px;
+  border: 1px solid #e1e9e3;
+  background: #fff;
+  color: var(--primary);
+  transition: border-color .2s, transform .2s, box-shadow .2s;
+}
+
+.industry-machine-link:hover {
+  border-color: #9fbea8;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 17px rgba(24, 58, 36, .08);
+}
+
+.industry-machine-link > img {
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  background: #edf4ef;
+}
+
+.industry-machine-link__text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.industry-machine-link__text strong {
+  color: #25382d;
+  font: 700 10px/1.35 Manrope, sans-serif;
+}
+
+.industry-machine-link__text small {
+  color: #7b887f;
+  font-size: 9px;
+}
+
+.industry-machine-link > svg {
+  flex: 0 0 auto;
+  color: var(--primary);
+}
+
+.industry-profile__empty {
+  color: #78867d;
+  font-size: 11px;
+}
+
+.industry-solutions-cta p {
+  max-width: 560px;
+  margin: 12px 0 0;
+  color: #d1ddd5;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* TABLET: stack the editorial industry sections for readable content */
+
+@media (max-width: 900px) {
+  .industry-profile {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .industry-profile.is-reversed .industry-profile__visual,
+  .industry-profile.is-reversed .industry-profile__content {
+    order: initial;
+  }
+
+  .industry-profile__visual img {
+    max-height: 390px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 680px) {
+  .industries-detail-list {
+    padding: 20px 0 48px;
+  }
+
+  .industry-profile {
+    padding: 18px;
+    margin-bottom: 16px;
+    gap: 21px;
+  }
+
+  .industry-profile__content h2 {
+    font-size: 29px;
+  }
+
+  .industry-profile__focus-list,
+  .industry-profile__machines {
+    grid-template-columns: 1fr;
+  }
+
+  .industry-solutions-cta .final-cta-inner {
+    gap: 24px;
+  }
+}
+/* RELEVANT MACHINERY – COMPACT MACHINE CARDS */
+
+.industry-machine-link {
+  background: #E8F1EA;
+  border: 1px solid #B8CCBE;
+}
+
+.industry-machine-link:hover {
+  background: #DCEADF;
+  border-color: #214E3B;
+  box-shadow: 0 7px 17px rgba(24, 58, 36, 0.12);
+}
+
+/* Machine name */
+.industry-machine-link__text strong {
+  color: #214E3B;
+  font-weight: 700;
+}
+
+/* Machine category */
+.industry-machine-link__text small {
+  color: #405449;
+  font-weight: 600;
+}

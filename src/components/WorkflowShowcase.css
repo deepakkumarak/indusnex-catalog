@@ -1,0 +1,324 @@
+/* INDUSNEX — Connected bottling workflow showcase */
+.workflow-band.workflow-showcase {
+  padding: 28px 0 25px;
+  background: var(--primary);
+  overflow: hidden;
+}
+
+.workflow-band.workflow-showcase::after {
+  opacity: 0.035;
+  right: 2%;
+  bottom: -135px;
+}
+
+.workflow-showcase__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  position: relative;
+  z-index: 1;
+}
+
+.workflow-showcase__intro {
+  max-width: 760px;
+}
+
+.workflow-showcase__intro .eyebrow {
+  color: var(--accent);
+}
+
+.workflow-showcase__intro h2 {
+  margin: 14px 0 14px;
+  color: #fff;
+  font-family: Manrope, sans-serif;
+  font-size: clamp(34px, 4vw, 46px);
+  line-height: 1.12;
+  letter-spacing: -1.8px;
+}
+
+.workflow-showcase__intro h2 em {
+  color: var(--accent);
+  font-style: normal;
+}
+
+.workflow-showcase__intro > p {
+  max-width: 680px;
+  margin: 0 0 22px;
+  color: #d1ddd5;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.workflow-showcase__cta {
+  min-height: 46px;
+}
+
+.workflow-showcase__panel {
+  width: 100%;
+  padding: 24px 22px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.62);
+  border-radius: 16px;
+  background: #f4f8f4;
+  box-shadow: 0 18px 42px rgba(5, 28, 18, 0.18);
+}
+
+.workflow-showcase__panel-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 20px 2px;
+  color: #183629;
+}
+
+.workflow-showcase__panel-icon {
+  display: grid;
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 10px;
+  background: #e1eee4;
+  color: var(--primary);
+}
+
+.workflow-showcase__panel-heading div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 14px;
+  row-gap: 3px;
+  min-width: 0;
+}
+
+.workflow-showcase__panel-heading strong {
+  color: #183629;
+  font: 700 14px Manrope, sans-serif;
+}
+
+.workflow-showcase__panel-heading div > span {
+  color: #66766c;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.workflow-showcase__steps {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.workflow-showcase__step {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  min-height: 205px;
+  flex-direction: column;
+  padding: 11px 10px 10px;
+  border: 1px solid #c9dcd0;
+  border-radius: 12px;
+  background: #E8F1EA;
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.workflow-showcase__step:hover {
+  transform: translateY(-4px);
+  border-color: #70a987;
+  box-shadow: 0 10px 22px rgba(25, 78, 49, 0.10);
+}
+
+.workflow-showcase__step-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 32px;
+}
+
+.workflow-showcase__number {
+  display: inline-grid;
+  flex: 0 0 32px;
+  width: 32px;
+  height: 30px;
+  place-items: center;
+  border-radius: 9px;
+  background: var(--primary);
+  color: #fff;
+  font: 800 12px Manrope, sans-serif;
+}
+
+.workflow-showcase__step h3 {
+  margin: 0;
+  color: #1b2d23;
+  font: 700 12px/1.25 Manrope, sans-serif;
+  letter-spacing: -0.2px;
+}
+
+.workflow-showcase__illustration {
+  display: grid;
+  height: 85px;
+  margin: 6px 0 4px;
+  place-items: center;
+}
+
+.workflow-showcase__illustration img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.workflow-showcase__step > p {
+  margin: auto 0 0;
+  color: #526258;
+  font-size: 10px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.workflow-showcase__connector {
+  position: absolute;
+  top: 50%;
+  right: -20px;
+  z-index: 2;
+  display: grid;
+  width: 23px;
+  height: 26px;
+  place-items: center;
+  transform: translateY(-50%);
+  color: #27794b;
+  pointer-events: none;
+}
+
+/* Tablet: two rows of three stages. The third stage connects down to stage four. */
+@media (max-width: 1000px) {
+  .workflow-showcase__steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: 26px;
+  }
+
+  .workflow-showcase__step:nth-child(3) .workflow-showcase__connector {
+    top: auto;
+    right: 50%;
+    bottom: -27px;
+    transform: translateX(50%) rotate(90deg);
+  }
+
+  .workflow-showcase__step:nth-child(6) .workflow-showcase__connector {
+    display: none;
+  }
+}
+
+/* Mobile: one clearly connected vertical sequence. */
+@media (max-width: 680px) {
+  .workflow-band.workflow-showcase {
+    padding: 28px 0 25px;
+  }
+
+  .workflow-showcase__inner {
+    gap: 12px;
+  }
+
+  .workflow-showcase__intro h2 {
+    font-size: 33px;
+    letter-spacing: -1.2px;
+  }
+
+  .workflow-showcase__panel {
+    padding: 17px 14px 18px;
+    border-radius: 13px;
+  }
+
+  .workflow-showcase__panel-heading {
+    align-items: flex-start;
+    margin-bottom: 17px;
+  }
+
+  .workflow-showcase__panel-heading strong {
+    font-size: 13px;
+  }
+
+  .workflow-showcase__steps {
+    grid-template-columns: 1fr;
+    row-gap: 25px;
+  }
+
+  .workflow-showcase__step {
+    min-height: 0;
+    display: grid;
+    grid-template-columns: 90px minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    column-gap: 13px;
+    padding: 5px;
+  }
+
+  .workflow-showcase__step-heading {
+    grid-column: 1 / -1;
+    margin-bottom: 8px;
+  }
+
+  .workflow-showcase__illustration {
+    grid-column: 1;
+    grid-row: 2;
+    height: 60px;
+    margin: 0;
+  }
+
+  .workflow-showcase__step > p {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: center;
+    text-align: left;
+    font-size: 11px;
+  }
+
+  .workflow-showcase__connector,
+  .workflow-showcase__step:nth-child(3) .workflow-showcase__connector {
+    top: auto;
+    right: 50%;
+    bottom: -25px;
+    transform: translateX(50%) rotate(90deg);
+  }
+
+  .workflow-showcase__step:nth-child(6) .workflow-showcase__connector {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .workflow-showcase__step {
+    transition: none;
+  }
+
+  .workflow-showcase__step:hover {
+    transform: none;
+  }
+}
+/* WORKFLOW CARDS – LIGHT GREEN THEME */
+
+.workflow-showcase__step {
+  background-color: #E8F1EA;
+  border: 1px solid #B8CCBE;
+  border-radius: 12px;
+}
+
+/* Stage headings */
+
+.workflow-showcase .workflow-showcase__step h3 {
+  color: #214E3B;
+  font-weight: 700;
+}
+
+/* Stage descriptions – improve readability */
+
+.workflow-showcase .workflow-showcase__step > p {
+  color: #405449;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Hover treatment */
+
+.workflow-showcase__step:hover {
+  background-color: #DCEADF;
+  border-color: #214E3B;
+  box-shadow: 0 10px 22px rgba(25, 78, 49, 0.14);
+}
